@@ -38,3 +38,25 @@ or
 bash
 
 /research mode: deep | "your question here"
+
+
+2. Browser app
+
+Start the app locally:
+bash
+
+python3 start.py
+
+or
+bash
+
+bash ui/launch.sh
+
+This opens a local browser UI for:
+
+    creating a project
+    choosing research mode
+    reviewing the prompt
+    tracking status
+    reading the final report
+
