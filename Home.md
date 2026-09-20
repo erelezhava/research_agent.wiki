@@ -28,3 +28,13 @@ Open the repo in Claude Code and run:
 
 ```bash
 /research "your question here"
+
+Add a mode prefix when useful:
+bash
+
+/research mode: quick | "your question here"
+
+or
+bash
+
+/research mode: deep | "your question here"
