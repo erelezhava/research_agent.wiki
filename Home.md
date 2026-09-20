@@ -40,7 +40,7 @@ bash
 /research mode: deep | "your question here"
 
 
-2. Browser app
+###2. Browser app
 
 Start the app locally:
 bash
